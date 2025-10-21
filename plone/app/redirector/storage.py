@@ -206,4 +206,5 @@ class RedirectionStorage(Persistent):
         return iter(self._paths)
 
     def __len__(self):
+        """TODO: Implement this function"""
         return len(self._paths)
