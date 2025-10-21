@@ -171,14 +171,6 @@ class RedirectionStorage(Persistent):
 
     __contains__ = has_path
 
-    def get(self, old_path, default=None):
-        old_path = self._canonical(old_path)
-        new_path = self._paths.get(old_path, default)
-        if isinstance(new_path, tuple):
-            # (new_path, date, manual)
-            return new_path[0]
-        return new_path
-
     def get_full(self, old_path, default=None):
         old_path = self._canonical(old_path)
         new_path = self._paths.get(old_path, default)
