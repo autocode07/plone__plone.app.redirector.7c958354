@@ -11,7 +11,7 @@ _marker = object()
 
 
 @implementer(IRedirectionStorage)
-class RedirectionStorage(Persistent):
+class RedirectionStorage():
     """Stores old paths to new paths.
 
     Note - instead of storing "new paths" it could store object ids or
